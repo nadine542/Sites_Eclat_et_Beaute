@@ -1,6 +1,6 @@
 .entete {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between; 
   text-decoration:none;
   background: linear-gradient(90deg, #c9a24a 0%, #f3d98b 50%, #c9a24a 100%);
@@ -159,17 +159,6 @@ background: linear-gradient(160deg, #2a0f4d 0%, #4a1f7a 55%, #6b2fa0 100%);
   color: #f5e6b8;  
   margin: 0;
   overflow-x: hidden; 
-}
-@media (min-width: 768px) {
-  header { padding: 15px 50px; }
-  .paragraphe { max-width: 700px; margin: 0 auto 50px; }
-}
-
-@media (min-width: 1024px) {
-  .carte1 { max-width: 900px; margin: 0 auto; }
-}
-@media (min-width: 1024px) {
-  .carte2 { max-width: 900px; margin: 0 auto; }
 }
 .services{
   text-align :center;
