@@ -24,7 +24,7 @@
 .entete nav a {
   margin-left: 5px;
   color :#6B5A85;
-  font-size :18px;
+  font-size :16px;
   text-decoration:none;
 }
 .second{
@@ -46,7 +46,7 @@ font-size:18px;
 .esperluette{
   color:#C99A3B;
   font-weight:400%;
-  font-family:italic;
+  font-style:italic;
   font-size:18px;
 }
 .sous{
@@ -377,7 +377,7 @@ strong {
 }
 @media (max-width: 768px) {
     body {
-        padding: 25px 10px;
+        padding: 0;
     }
 
     .booking-container {
